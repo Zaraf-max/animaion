@@ -1,0 +1,25 @@
+img{
+     height: auto;
+    max-width:200px ;
+    display: block;
+    margin:  auto;
+    margin-top:  100px; 
+    border-radius: 50%;
+    border: 5px solid rgb(92, 72, 108);
+}
+img:hover{
+    
+    animation-name: imag-animi;
+    animation-duration: 10s;
+}
+@keyframes imag-animi {
+    from{
+        max-width: 200px;
+        border-color: red;
+    }
+    to{
+        max-width: 300px;
+        border-color: yellow;
+    }
+    
+}
